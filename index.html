@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nitesh Kumar is a Python programmer and aspiring ML engineer building practical machine learning, NLP, computer vision, and backend projects.">
+  <meta name="theme-color" content="#101820">
+  <meta property="og:title" content="Nitesh Kumar | Python & Machine Learning">
+  <meta property="og:description" content="Python programmer building practical machine learning, NLP, computer vision, and backend projects.">
+  <title>Nitesh Kumar | Python & Machine Learning</title>
+
+  <!--
+    - favicon
+  -->
+  <link rel="icon" href="./assets/images/favicon.svg" type="image/svg+xml">
+
+  <!--
+    - custom css link
+  -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <!--
+    - google font link
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!--
+    - #MAIN
+  -->
+
+  <main>
+
+    <!--
+      - #SIDEBAR
+    -->
+
+    <aside class="sidebar" data-sidebar>
+
+      <div class="sidebar-info">
+
+        <figure class="avatar-box">
+          <img src="./assets/images/profile-nitesh.jpeg" alt="Portrait of Nitesh Kumar" width="80" height="80">
+        </figure>
+
+        <div class="info-content">
+          <h1 class="name" title="Nitesh Kumar">Nitesh Kumar</h1>
+
+          <p class="title">Python Programmer</p>
+        </div>
+
+        <button class="info_more-btn" data-sidebar-btn>
+          <span>Show Contacts</span>
+
+          <ion-icon name="chevron-down"></ion-icon>
+        </button>
+
+      </div>
+
+      <div class="sidebar-info_more">
+
+        <div class="separator"></div>
+
+        <ul class="contacts-list">
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="mail-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Email</p>
+
+              <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=niteshkumaryp%40gmail.com" class="contact-link" target="_blank" rel="noopener noreferrer">niteshkumaryp@gmail.com</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="phone-portrait-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Phone</p>
+
+              <a href="tel:+919369123248" class="contact-link">+91 9369123248</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="calendar-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Graduation</p>
+
+              <time datetime="2027-12-31">Expected 2027</time>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="location-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Location</p>
+
+              <address>Lucknow, Uttar Pradesh</address>
+            </div>
+
+          </li>
+
+        </ul>
+
+        <div class="separator"></div>
+
+        <ul class="social-list">
+
+          <li class="social-item">
+            <a href="https://github.com/niteshkpc" class="social-link" target="_blank" rel="noopener" aria-label="GitHub profile">
+              <ion-icon name="logo-github"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="https://www.linkedin.com/in/niteshkumar02" class="social-link" target="_blank" rel="noopener" aria-label="LinkedIn profile">
+              <ion-icon name="logo-linkedin"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=niteshkumaryp%40gmail.com" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Email Nitesh Kumar">
+              <ion-icon name="mail-outline"></ion-icon>
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </aside>
+
+
+
+
+
+    <!--
+      - #main-content
+    -->
+
+    <div class="main-content">
+
+      <!--
+        - #NAVBAR
+      -->
+
+      <nav class="navbar">
+
+        <ul class="navbar-list">
+
+          <li class="navbar-item">
+            <button class="navbar-link  active" data-nav-link>About</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Resume</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Projects</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Contact</button>
+          </li>
+
+        </ul>
+
+      </nav>
+
+
+
+
+
+      <!--
+        - #ABOUT
+      -->
+
+      <article class="about  active" data-page="about">
+
+        <header class="portfolio-hero">
+          <div class="hero-topline">
+            <p class="hero-status"><span aria-hidden="true"></span> Open to entry-level opportunities</p>
+            <p class="hero-location">Lucknow, India</p>
+          </div>
+          <p class="hero-kicker">Python / Machine Learning / Backend</p>
+          <h2 class="hero-title">Building practical software from data.</h2>
+          <p class="hero-copy">
+            I'm Nitesh Kumar, a Computer Science (AI & ML) student who enjoys turning messy data and real problems
+            into useful Python applications, from model experiments to deployed APIs.
+          </p>
+          <ul class="hero-focus-list" aria-label="Areas of focus">
+            <li>Machine learning</li>
+            <li>NLP & computer vision</li>
+            <li>Python APIs</li>
+          </ul>
+          <div class="hero-actions">
+            <a href="https://github.com/niteshkpc" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/in/niteshkumar02" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=niteshkumaryp%40gmail.com" target="_blank" rel="noopener noreferrer">Email</a>
+          </div>
+          <span class="hero-monogram" aria-hidden="true">NK</span>
+        </header>
+
+
+        <!--
+          - service
+        -->
+
+        <section class="service">
+
+          <h3 class="h3 service-title">What I Build</h3>
+
+          <ul class="service-list">
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-design.svg" alt="design icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Python Development</h4>
+
+                <p class="service-item-text">
+                  Clean, maintainable Python applications for data processing, automation, and software solutions.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Data & NLP</h4>
+
+                <p class="service-item-text">
+                  Data preprocessing, analysis, TF-IDF, transformer models, text summarization, and NLP applications.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-app.svg" alt="mobile app icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Computer Vision</h4>
+
+                <p class="service-item-text">
+                  Real-time face recognition, attendance systems, OCR, video processing, and OpenCV pipelines.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-photo.svg" alt="camera icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Backend Development</h4>
+
+                <p class="service-item-text">
+                  Backend services with FastAPI and Flask, database integration, CI/CD, and deployable Python applications.
+                </p>
+              </div>
+
+            </li>
+
+          </ul>
+
+        </section>
+
+
+        <section class="credentials">
+
+          <h3 class="h3 credentials-title">Certifications & Highlights</h3>
+
+          <ul class="credentials-list">
+            <li class="credential-card">
+              <span class="credential-icon" aria-hidden="true"><ion-icon name="code-slash-outline"></ion-icon></span>
+              <div>
+                <h4 class="h4">Java Programming</h4>
+                <p>Programming certification</p>
+              </div>
+            </li>
+
+            <li class="credential-card">
+              <span class="credential-icon" aria-hidden="true"><ion-icon name="globe-outline"></ion-icon></span>
+              <div>
+                <h4 class="h4">Frontend Web Development</h4>
+                <p>Web development certification</p>
+              </div>
+            </li>
+
+            <li class="credential-card">
+              <span class="credential-icon" aria-hidden="true"><ion-icon name="trophy-outline"></ion-icon></span>
+              <div>
+                <h4 class="h4">Nexus Hackathon x DEVRhylme</h4>
+                <p>Participant certificate</p>
+              </div>
+            </li>
+          </ul>
+
+        </section>
+
+        <section class="service">
+
+          <h3 class="h3 service-title">My ML Developer Workflow</h3>
+
+          <ul class="service-list">
+
+            <li class="service-item">
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Clean & Prepare Data</h4>
+                <p class="service-item-text">
+                  Handle missing values, duplicates, and text preprocessing with Pandas, NumPy, and NLTK.
+                </p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Explore & Visualize</h4>
+                <p class="service-item-text">
+                  Use exploratory data analysis and Matplotlib plots to understand distributions, patterns, and class
+                  balance.
+                </p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Engineer Features & Train</h4>
+                <p class="service-item-text">
+                  Prepare useful features such as TF-IDF, then train and compare suitable Scikit-learn or PyTorch
+                  models.
+                </p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Evaluate & Improve</h4>
+                <p class="service-item-text">
+                  Check accuracy, precision, recall, F1-score, and confusion matrices; iterate based on the results.
+                </p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Deploy & Share</h4>
+                <p class="service-item-text">
+                  Serve the model with FastAPI or Streamlit, then use Git and CI/CD practices to share and maintain it.
+                </p>
+              </div>
+            </li>
+
+          </ul>
+
+        </section>
+
+
+      </article>
+
+
+
+
+
+      <!--
+        - #RESUME
+      -->
+
+      <article class="resume" data-page="resume">
+
+        <header>
+          <h2 class="h2 article-title">Resume</h2>
+        </header>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Education</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">S R Institution of Management and Technology</h4>
+
+              <span>B.Tech CSE (AI & ML) — Expected 2027</span>
+
+              <p class="timeline-text">
+                Computer Science with specialization in Artificial Intelligence and Machine Learning.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Lucknow Model Public Inter College</h4>
+
+              <span>Intermediate (Class XII) — 2023</span>
+
+              <p class="timeline-text">
+                Completed higher secondary education in Lucknow, Uttar Pradesh.
+              </p>
+
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Selected Projects</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">SpamShield — SMS Spam Detection</h4>
+
+              <span>Personal Project</span>
+
+              <p class="timeline-text">
+                Built an NLP pipeline with Pandas, NumPy, NLTK, TF-IDF, and Scikit-learn, achieving 97.33% accuracy
+                and 100% precision. Deployed an interactive Streamlit application.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Text Summarizer</h4>
+
+              <span>Minor Project</span>
+
+              <p class="timeline-text">
+                Built transformer-based text summarization with HuggingFace and exposed the pipeline through a FastAPI
+                REST API.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Intelligent AI Attendance System</h4>
+
+              <span>Academic Project</span>
+
+              <p class="timeline-text">
+                Developed real-time facial recognition, OCR badge verification, and video processing using OpenCV,
+                deep learning, Flask, and CI/CD workflows.
+              </p>
+
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="skill">
+
+          <h3 class="h3 skills-title">Technical Skills</h3>
+
+          <ul class="skills-list content-card tech-skill-grid">
+
+            <li class="tech-skill-group tech-skill-highlight">
+              <h4 class="tech-skill-title">Core Languages</h4>
+              <div class="tech-skill-tags">
+                <span class="tech-skill-tag tech-skill-featured">Python</span>
+                <span class="tech-skill-tag">Java</span>
+                <span class="tech-skill-tag">SQL</span>
+              </div>
+            </li>
+
+            <li class="tech-skill-group">
+              <h4 class="tech-skill-title">Machine Learning & Data</h4>
+              <div class="tech-skill-tags">
+                <span class="tech-skill-tag">PyTorch</span>
+                <span class="tech-skill-tag">Scikit-learn</span>
+                <span class="tech-skill-tag">Pandas</span>
+                <span class="tech-skill-tag">NumPy</span>
+                <span class="tech-skill-tag">EDA</span>
+                <span class="tech-skill-tag">Feature Engineering</span>
+              </div>
+            </li>
+
+            <li class="tech-skill-group">
+              <h4 class="tech-skill-title">NLP & Computer Vision</h4>
+              <div class="tech-skill-tags">
+                <span class="tech-skill-tag">HuggingFace Transformers</span>
+                <span class="tech-skill-tag">NLTK</span>
+                <span class="tech-skill-tag">OpenCV</span>
+                <span class="tech-skill-tag">Voice Recognition</span>
+                <span class="tech-skill-tag">Audio Processing</span>
+              </div>
+            </li>
+
+            <li class="tech-skill-group">
+              <h4 class="tech-skill-title">Backend & Web</h4>
+              <div class="tech-skill-tags">
+                <span class="tech-skill-tag">FastAPI</span>
+                <span class="tech-skill-tag">Flask</span>
+                <span class="tech-skill-tag">Streamlit</span>
+                <span class="tech-skill-tag">HTML</span>
+                <span class="tech-skill-tag">CSS</span>
+                <span class="tech-skill-tag">JavaScript</span>
+              </div>
+            </li>
+
+            <li class="tech-skill-group">
+              <h4 class="tech-skill-title">Tools & Foundations</h4>
+              <div class="tech-skill-tags">
+                <span class="tech-skill-tag">Git & GitHub</span>
+                <span class="tech-skill-tag">VS Code</span>
+                <span class="tech-skill-tag">Data Structures & Algorithms</span>
+                <span class="tech-skill-tag">OOP</span>
+                <span class="tech-skill-tag">DBMS</span>
+                <span class="tech-skill-tag">MongoDB</span>
+                <span class="tech-skill-tag">Kubernetes</span>
+                <span class="tech-skill-tag">CI/CD</span>
+              </div>
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+
+
+
+      <!--
+        - #PORTFOLIO
+      -->
+
+      <article class="portfolio" data-page="projects">
+
+        <header>
+          <h2 class="h2 article-title">Projects</h2>
+        </header>
+
+        <section class="projects">
+
+          <ul class="filter-list">
+
+            <li class="filter-item">
+              <button class="active" data-filter-btn>All</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Machine Learning</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>NLP / API</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Computer Vision</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Concept</button>
+            </li>
+
+          </ul>
+
+          <div class="filter-select-box">
+
+            <button class="filter-select" data-select>
+
+              <div class="select-value" data-selecct-value>Select category</div>
+
+              <div class="select-icon">
+                <ion-icon name="chevron-down"></ion-icon>
+              </div>
+
+            </button>
+
+            <ul class="select-list">
+
+              <li class="select-item">
+                <button data-select-item>All</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Machine Learning</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>NLP / API</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Computer Vision</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Concept</button>
+              </li>
+
+            </ul>
+
+          </div>
+
+          <ul class="project-list">
+
+            <li class="project-item active" data-filter-item data-category="machine learning">
+              <div class="project-card">
+
+                <figure class="project-img">
+                  <img src="./assets/images/project-spamshield.png" alt="SMS spam detection project with confusion matrix" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">SpamShield</h3>
+
+                <p class="project-category">Machine Learning / NLP</p>
+                <p class="project-description">
+                  Built an end-to-end SMS spam classifier with Pandas, NumPy, NLTK, and TF-IDF. Benchmarked multiple
+                  models; Multinomial Naive Bayes achieved 97.33% accuracy and 100% precision. Includes a Streamlit
+                  app for live predictions and Matplotlib performance visualizations.
+                </p>
+
+              </div>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="computer vision">
+              <div class="project-card">
+
+                <figure class="project-img">
+                  <img src="./assets/images/project-attendance.png" alt="AI facial-recognition attendance system" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">AI Attendance System</h3>
+
+                <p class="project-category">Computer Vision / Flask</p>
+                <p class="project-description">
+                  Developed a real-time attendance system using OpenCV and deep learning, with OCR-based ID badge
+                  verification. Built Flask REST API services and CI/CD workflows to support reliable, low-latency
+                  video processing.
+                </p>
+
+              </div>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="nlp / api">
+              <div class="project-card">
+
+                <figure class="project-img">
+                  <img src="./assets/images/project-2.png" alt="Text summarization project" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Text Summarizer</h3>
+
+                <p class="project-category">NLP / FastAPI</p>
+                <p class="project-description">
+                  Created a HuggingFace Transformer-based summarization pipeline, including web-text collection,
+                  cleaning, and tokenization. Exposed it through a FastAPI REST API for on-demand summaries.
+                </p>
+
+              </div>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="concept">
+              <div class="project-card">
+
+                <figure class="project-img">
+                  <img src="./assets/images/project-voice-assistant.svg" alt="Python voice assistant concept" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Python Voice Assistant (Concept)</h3>
+
+                <p class="project-category">Concept / Python Audio</p>
+                <p class="project-description">
+                  A proposed next project based on my voice-recognition and audio-processing interests: a Python
+                  assistant that turns spoken commands into useful actions, with clear feedback and configurable
+                  commands.
+                </p>
+
+              </div>
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+
+
+
+      <!--
+        - #CONTACT
+      -->
+
+      <article class="contact" data-page="contact">
+
+        <header>
+          <h2 class="h2 article-title">Contact</h2>
+        </header>
+
+        <section class="mapbox" data-mapbox>
+          <figure>
+            <iframe
+              src="https://www.google.com/maps?q=Lucknow%2C%20Uttar%20Pradesh&output=embed"
+              title="Map showing Lucknow, Uttar Pradesh"
+              width="400" height="300" loading="lazy"></iframe>
+          </figure>
+        </section>
+
+        <section class="contact-form">
+
+          <h3 class="h3 form-title">Contact Form</h3>
+
+          <p class="contact-form-note">Submitting opens your email app with the message ready to send.</p>
+
+          <form action="mailto:niteshkumaryp@gmail.com" method="post" enctype="text/plain" class="form" data-form>
+
+            <div class="input-wrapper">
+              <input type="text" name="fullname" class="form-input" placeholder="Full name" aria-label="Full name" required data-form-input>
+
+              <input type="email" name="email" class="form-input" placeholder="Email address" aria-label="Email address" required data-form-input>
+            </div>
+
+            <textarea name="message" class="form-input" placeholder="Your Message" aria-label="Your message" required data-form-input></textarea>
+
+            <button class="form-btn" type="submit" disabled data-form-btn>
+              <ion-icon name="paper-plane"></ion-icon>
+              <span>Send Message</span>
+            </button>
+
+          </form>
+
+        </section>
+
+      </article>
+
+    </div>
+
+  </main>
+
+
+
+
+
+
+  <!--
+    - custom js link
+  -->
+  <script src="./assets/js/script.js"></script>
+
+  <!--
+    - ionicon link
+  -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
